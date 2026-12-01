@@ -81,12 +81,15 @@ function card(o){
   c.append(m);
   if(o.placement_hint)c.append(el('div','hint','Placement: '+o.placement_hint));
   if(o.observed_in)c.append(el('div','hint','Seen in: '+o.observed_in));
+  if(o.match_confidence)c.append(el('div','hint','Match: '+o.match_confidence+(o.source_account?' · '+o.source_account:'')));
+  if(safeUrl(o.source_post)){const a=el('a','hint','Instagram post');a.href=o.source_post;a.target='_blank';a.rel='noopener';c.append(a)}
+  if(o.note)c.append(el('div','hint',o.note));
   const ul=el('ul','cands');
   (o.candidates||[]).forEach(k=>{
     const li=el('li');const u=safeUrl(k.url);
     if(u){const a=el('a',null,k.label||u);a.href=u;a.target='_blank';a.rel='noopener';li.append(a)}else li.append(el('span',null,k.label||'Candidate'));
     const pr=price(k);if(pr)li.append(el('span','px',pr));
-    [dims(k),k.socket?'Socket '+k.socket:'',k.dims_note,k.notes].filter(Boolean).forEach(t=>li.append(el('span','sub',t)));
+    [dims(k),k.socket?'Socket '+k.socket:'',k.dims_note,k.notes,k.price_verified===false&&pr?'Price not verified':'',k.verification_note].filter(Boolean).forEach(t=>li.append(el('span','sub',t)));
     ul.append(li)});
   c.append(ul.children.length?ul:el('div','empty','No candidates yet.'));
   return c;

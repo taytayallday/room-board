@@ -9,9 +9,10 @@
       "rejected"
     ],
     "caveat": "Product pages were not opened. Prices/stock come from search snippets and the creator's Linktree and may be out of date.",
-    "updated": "2026-11-28: lamps added from Swedish shop pages and the creator's Linktree; prices read that day",
+    "updated": "2026-12-01: 16 items added by Muse from an Instagram scan",
     "notes_added_2026_11_28": "Added 5 style refs and 14 objects from screenshots the user sent (yohan.lai, eloisepreen, krop_fashion). Identifications of products in photos (e.g. Camaleonda, Togo, G Plan Astro) are visual guesses, marked 'looks like'.",
-    "notes_added_2026_11_28_batch2": "Added from 8 more screenshots (homewithpauly, artecollective_ ad, estheticvintage, thepreluv, 444leafhome, trashboy_nyc, connors_house, obsession.salect). Product names marked 'looks like' are visual guesses. dimensions_stated is copied from a listing only when the listing stated it. Product pages were not opened."
+    "notes_added_2026_11_28_batch2": "Added from 8 more screenshots (homewithpauly, artecollective_ ad, estheticvintage, thepreluv, 444leafhome, trashboy_nyc, connors_house, obsession.salect). Product names marked 'looks like' are visual guesses. dimensions_stated is copied from a listing only when the listing stated it. Product pages were not opened.",
+    "notes_added_2026_12_01_muse": "New finds only, added by Muse on 2026-12-01 from an Instagram scan. No tagged products were found on the 14 posts checked with media-understanding, so all matches are search-based: exact / close / similar, never 'tagged'. Prices/stock come from search snippets, Meta Catalog, or product pages opened on 2026-12-01 where price_verified is true; unverified prices may be out of date."
   },
   "style_references": {
     "modern_cozy_maximalist": {
@@ -1265,6 +1266,377 @@
       "candidates": [],
       "blender_hint": "emissive strip lights or area lights in orange, cyan and magenta along wall/ceiling edges",
       "status": "reference_only"
+    },
+    {
+      "id": "electronics_soundbar_kef_xio",
+      "name": "KEF XIO Dolby Atmos soundbar",
+      "category": "electronics",
+      "subtype": "soundbar",
+      "status": "candidate",
+      "style_ref": [
+        "organic_mid_century"
+      ],
+      "observed_in": "zachs.space cinema room post, 2026-07-18: 'Been using the @kef.eu XIO soundbar for a while now'",
+      "blender_hint": "long low black bar under / in front of TV, slim, on console",
+      "candidates": [
+        {
+          "label": "KEF XIO Soundbar (ListenUp)",
+          "price_usd": 1999.99,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01, not opened on the product page. Same $1,999.99 at Audio Advice / RockOnAV in catalog.",
+          "url": "https://listenup.com/products/kef-xio-soundbar"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/p/Da7-WIYCvE5/",
+      "source_account": "zachs.space",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_planter_pole_stiffel_1950s",
+      "name": "Stiffel tension-pole planter lamp, late 1950s (Ted Stiffel)",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "seventies_wood_paneled",
+        "vintage_mid_century_collector"
+      ],
+      "observed_in": "estheticvintage reel, 2026-11-20: late-1950s planter lamp pole designed by Ted Stiffel for Stiffel Lighting",
+      "blender_hint": "brass pole floor-to-ceiling, two cone shades, lower planter with green pothos",
+      "candidates": [
+        {
+          "label": "Stiffel pole lamps (1stDibs browse — vintage, prices vary by piece)",
+          "price_usd": null,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "No single buy price: 1stDibs search 2026-12-01 lists Stiffel pole lamps $675-$2,850, avg $1,925; a 1957 pair with planters was $2,750 sold out on Bidsquare. Vintage — expect $500-$2,000+ depending on condition.",
+          "url": "https://www.1stdibs.com/buy/stiffel-pole-lamp/"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/Df9-D6GglEw/",
+      "source_account": "estheticvintage",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_column_of_light_modeline_1965",
+      "name": "Modeline 'Column of Light' floor lamp, 1965, by John Keal",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "vintage_mid_century_collector"
+      ],
+      "observed_in": "estheticvintage reel, 2026-11-30: '1965 Column of Light floor lamp designed by John Keal for Modeline of California'",
+      "blender_hint": "tall illuminated column, dark wood frame, multiple vertical fabric shades, in wood-panelled living room with mustard sofas and green shag rug",
+      "candidates": [
+        {
+          "label": "Modeline floor lamps (1stDibs browse — vintage, prices vary by piece)",
+          "price_usd": null,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "No single buy price: 1stDibs search 2026-12-01 lists Modeline floor lamps $575-$4,293, avg $1,950. The exact 'Column of Light' piece was offered for sale by the creator — ask estheticvintage directly.",
+          "url": "https://www.1stdibs.com/buy/modeline-floor-lamp/"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/DgXveYHArDn/",
+      "source_account": "estheticvintage",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_govee_lantern_floor",
+      "name": "Govee Lantern Floor Lamp, Halo Gradient RGBIC",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "yohan.lai reel, 2026-11-21: Amazon Black Friday lamp finds, #3 Govee Lantern Floor Lamp",
+      "blender_hint": "tall slim lantern / corner lamp, glowing white/pink/blue gradient",
+      "candidates": [
+        {
+          "label": "Govee Lantern Floor Lamp, Halo Gradient RGBIC Smart Corner Lamp (Best Buy)",
+          "price_usd": 99.99,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01, not opened on the product page. Amazon listing via a third-party seller showed $188.49 in the same search — Best Buy $99.99 is the cleaner match.",
+          "url": "https://www.bestbuy.com/product/govee-lantern-floor-lamp-halo-gradient-rgbic-smart-corner-lamp-with-luminblend--matter-compatible-white/J3GWQH2VQY/sku/12608188"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/DgARe9ZAo8U/",
+      "source_account": "yohan.lai",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_govee_uplighter_nebula",
+      "name": "Govee Uplighter Floor Lamp with Nebula Effect",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "yohan.lai reel, 2026-11-21: Amazon Black Friday lamp finds, #4 Govee Uplighter, projects colourful cloud projections on ceiling",
+      "blender_hint": "uplighter projecting red/purple/blue nebula clouds on ceiling",
+      "candidates": [
+        {
+          "label": "Govee Uplighter Floor Lamp with Nebula Effect (Voltixam shop via catalog)",
+          "price_usd": 65.66,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01 only, seller is an unfamiliar shop — treat as unverified / close match, check Govee / Amazon directly before ordering.",
+          "url": "https://voltixam.shop/products/govee-uplighter-floor-lamp-nebula"
+        }
+      ],
+      "match_confidence": "close",
+      "source_post": "https://www.instagram.com/reel/DgARe9ZAo8U/",
+      "source_account": "yohan.lai",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "sofa_futon_orikaso_convertible",
+      "name": "ORIKASO convertible futon sofa bed",
+      "category": "seating",
+      "subtype": "sofa_bed",
+      "status": "candidate",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "yohan.lai reel, 2026-11-22: 'My top 10 decor Black Friday Amazon finds', #7 ORIKASO convertible futon sofa bed, shown with creator lying on it",
+      "blender_hint": "low convertible futon, dark green couch in the reel (the creator's own sofa, not necessarily the ORIKASO colour)",
+      "candidates": [
+        {
+          "label": "ORIKASO convertible futon sofa bed (Amazon — no exact listing found in catalog/web search)",
+          "price_usd": null,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "No exact ORIKASO listing found in Meta Catalog or web search 2026-12-01. Similar 70-79 in convertible futons on Amazon/Target run $179-$418 (e.g. Dyonery 71 in, $229 at Target). Search Amazon for 'ORIKASO futon' before ordering.",
+          "url": "https://www.amazon.com/s?k=ORIKASO+convertible+futon+sofa+bed"
+        }
+      ],
+      "match_confidence": "close",
+      "source_post": "https://www.instagram.com/reel/DgDKd43hXdE/",
+      "source_account": "yohan.lai",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_calcifer_flame",
+      "name": "Calcifer moving-flame lamp (Howl's Moving Castle)",
+      "category": "lamp",
+      "subtype": "table_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "japanese_retro_apartment"
+      ],
+      "observed_in": "yohan.lai reel, 2026-11-22: top 10 Amazon finds, #3 Calcifer moving flame lamp",
+      "blender_hint": "small flame-shaped lamp, orange/red glow, on shelf/desk",
+      "candidates": [
+        {
+          "label": "Calcifer Howl's Moving Castle Resin Lamp (ArtLEMI)",
+          "price_usd": 63.9,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01, not opened. Another Calcifer lamp (EgoartByVan) was $149 in the same search — these are different makers of the same character lamp, so this is a close/similar match, not a confirmed exact Amazon listing.",
+          "url": "https://artlemi.com/products/calcifer-howl-s-moving-castle-resin-lamp"
+        },
+        {
+          "label": "Calcifer Howl's Moving Castle Lamp (EgoartByVan)",
+          "price_usd": 149.0,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01, not opened.",
+          "url": "https://egoartbyvan.com/products/calcifer-howls-moving-castle-lamp"
+        }
+      ],
+      "match_confidence": "close",
+      "source_post": "https://www.instagram.com/reel/DgDKd43hXdE/",
+      "source_account": "yohan.lai",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "table_magis_lem_adjustable",
+      "name": "Magis Lem adjustable table, 1980s (Van Onck)",
+      "category": "table",
+      "subtype": "side_table",
+      "status": "candidate",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "observed_in": "Saved post by junketervintage, 2026-09-15: '80s Magis Lem Adjustable Table Made in Italy — infinite up-down positions with pull of lever and a twist'",
+      "blender_hint": "round wooden top on chrome spider-leg base, tilts / adjusts height",
+      "candidates": [
+        {
+          "label": "Magis Lem / Van Onck furniture (1stDibs browse — vintage, prices vary by piece)",
+          "price_usd": null,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "No single Lem price found in catalog or web search 2026-12-01. 1stDibs Van Onck pieces in the search ranged $520-$2,700. Vintage — search 1stDibs / Pamono for 'Magis Lem'.",
+          "url": "https://www.1stdibs.com/creators/andries-and-hiroko-van-onck/furniture/"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/DdUh7ZkO-hz/",
+      "source_account": "junketervintage",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_hotdog_yellowpop",
+      "name": "YELLOWPOP Hot Dog Lamp by Jon Burgerman",
+      "category": "lamp",
+      "subtype": "table_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "observed_in": "krop_fashion reel, 2026-10-21: 'The cutest hotdog lamp' — unboxed from pink YELLOWPOP package, glowing pink hot dog with smiling face and yellow mustard squiggle",
+      "blender_hint": "soft glowing pink hot-dog shape with yellow mustard squiggle, on shelf / metal side table",
+      "candidates": [
+        {
+          "label": "PopBox Hot Dog by Jon Burgerman (Yellowpop)",
+          "price_usd": 299.0,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01, not opened on the product page. Exact product name matches the reel.",
+          "url": "https://www.yellowpop.com/products/popbox-hot-dog-by-jon-burgerman"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/Dew5pWuJ7A-/",
+      "source_account": "krop_fashion",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "lamp_sunset_pullcord_krop",
+      "name": "Sunset lamp, wall-mounted, pull-cord (krop_fashion)",
+      "category": "lamp",
+      "subtype": "wall_lamp",
+      "status": "candidate",
+      "style_ref": [
+        "retro_futurism"
+      ],
+      "observed_in": "krop_fashion reel, 2026-08-05: square wall lamp, gradient yellow-orange-red-black with glowing sun in centre, two pull cords — pulling black cord raises/brightens the sun",
+      "blender_hint": "square box on wall, sunset gradient face, glowing circular sun",
+      "candidates": [],
+      "match_confidence": "similar",
+      "source_post": "https://www.instagram.com/reel/DbrcuhspBMf/",
+      "source_account": "krop_fashion",
+      "note": "No brand named in the post and no buy link found — listed as a style reference. Search 'sunset pull cord lamp' / krop.store (creator says 'Lamp available at our website in bio').",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "art_displate_metal_posters",
+      "name": "Displate metal posters (Porsche 911 GT3, PlayStation, Call of Duty Ghost, nebula, espresso)",
+      "category": "wall_art",
+      "subtype": "poster",
+      "status": "candidate",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "observed_in": "zachs.space reel, 2026-11-10: metal posters from @displate, magnetic mounting — Porsche 911 GT3 on red-purple gradient, PlayStation DualSense 'NEVER STOP PLAYING', Call of Duty Ghost, nebula/galaxy, espresso pour, white Porsche 911",
+      "blender_hint": "glossy metal posters on black wall, magnetic mount",
+      "candidates": [
+        {
+          "label": "Displate metal poster, standard size (Displate)",
+          "price_usd": 49.99,
+          "price_verified": false,
+          "verified_at": null,
+          "verification_note": "Price from Meta Catalog search 2026-12-01 ($49.99 for standard Displate posters generally), not opened. The exact designs in the reel were not in the catalog top results — browse Displate for the Porsche / PlayStation designs.",
+          "url": "https://displate.com"
+        }
+      ],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/DfkLqSBqEJF/",
+      "source_account": "zachs.space",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "decor_hoptimist_bumble_yellow",
+      "name": "Hoptimist Bumble figurine, yellow",
+      "category": "decor",
+      "subtype": "figurine",
+      "status": "candidate",
+      "style_ref": [
+        "japanese_retro_apartment"
+      ],
+      "observed_in": "yohan.lai reel, 2026-11-22: top 10 Amazon finds, #10 yellow Hoptimist Bumble figurine",
+      "blender_hint": "small yellow bumble figurine on shelf",
+      "candidates": [],
+      "match_confidence": "exact",
+      "source_post": "https://www.instagram.com/reel/DgDKd43hXdE/",
+      "source_account": "yohan.lai",
+      "note": "Named in the reel but no price / buy link verified in this pass — search Amazon for 'Hoptimist Bumble yellow'.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "sofa_corduroy_dark_green_444leaf",
+      "name": "Dark green corduroy sofa (444leafhome living room)",
+      "category": "seating",
+      "subtype": "sofa",
+      "status": "reference_only",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "444leafhome reels, 2026-11-29 to 2026-12-01: dark green corduroy sofa with patterned throws/pillows, black-and-white checkerboard rug, chrome arc lamp, pink paper lantern",
+      "blender_hint": "dark green corduroy sofa, low, with patterned throws",
+      "candidates": [],
+      "match_confidence": "similar",
+      "source_post": "https://www.instagram.com/reel/Dga9xo7vHdu/",
+      "source_account": "444leafhome",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "rug_checkerboard_black_white_444leaf",
+      "name": "Black-and-white checkerboard rug (444leafhome)",
+      "category": "rug",
+      "status": "reference_only",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "444leafhome reels, 2026-11-29 to 2026-12-01: black-and-white checkerboard rug under the dark green corduroy sofa",
+      "blender_hint": "flat plane, black-and-white checkerboard pattern",
+      "candidates": [],
+      "match_confidence": "similar",
+      "source_post": "https://www.instagram.com/reel/Dga9xo7vHdu/",
+      "source_account": "444leafhome",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "sofa_brown_leather_jason",
+      "name": "Brown leather sofa (1956 mid-century home, Tucson)",
+      "category": "seating",
+      "subtype": "sofa",
+      "status": "reference_only",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "observed_in": "Saved post by jason_thirty1, 2026-07-02: walkthrough of restored 1956 mid-century home — second living space with white tile floors, brown leather sofa, white brick fireplace with colourful longhorn skull",
+      "blender_hint": "brown leather sofa, low, in bright living space with white brick fireplace",
+      "candidates": [],
+      "match_confidence": "similar",
+      "source_post": "https://www.instagram.com/reel/DaS9GzlSE_m/",
+      "source_account": "jason_thirty1",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "rug_red_shag_jason",
+      "name": "Red shag carpet (sunken living room, 1956 home)",
+      "category": "rug",
+      "status": "reference_only",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "observed_in": "Saved post by jason_thirty1, 2026-07-02: sunken living room with lime-green ceiling, red shag carpet, geometric wallpaper, vintage console TV",
+      "blender_hint": "high-pile red shag plane, sunken living room",
+      "candidates": [],
+      "match_confidence": "similar",
+      "source_post": "https://www.instagram.com/reel/DaS9GzlSE_m/",
+      "source_account": "jason_thirty1",
+      "added": "2026-12-01"
     }
   ]
 }
