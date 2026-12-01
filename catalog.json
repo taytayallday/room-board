@@ -1,0 +1,1270 @@
+{
+  "meta": {
+    "purpose": "Object dictionary for previewing items in a Home 5D -> Blender room before ordering. One entry per object; dimensions are null where the source did not state them (do not guess - fill in from the product page).",
+    "created": "2026-11-26",
+    "units": "cm (inch originals kept in dims_note)",
+    "status_values": [
+      "candidate",
+      "ordered",
+      "rejected"
+    ],
+    "caveat": "Product pages were not opened. Prices/stock come from search snippets and the creator's Linktree and may be out of date.",
+    "updated": "2026-11-28: lamps added from Swedish shop pages and the creator's Linktree; prices read that day",
+    "notes_added_2026_11_28": "Added 5 style refs and 14 objects from screenshots the user sent (yohan.lai, eloisepreen, krop_fashion). Identifications of products in photos (e.g. Camaleonda, Togo, G Plan Astro) are visual guesses, marked 'looks like'.",
+    "notes_added_2026_11_28_batch2": "Added from 8 more screenshots (homewithpauly, artecollective_ ad, estheticvintage, thepreluv, 444leafhome, trashboy_nyc, connors_house, obsession.salect). Product names marked 'looks like' are visual guesses. dimensions_stated is copied from a listing only when the listing stated it. Product pages were not opened."
+  },
+  "style_references": {
+    "modern_cozy_maximalist": {
+      "source_account": "instagram.com/homewithpauly",
+      "shop_page": "https://linktr.ee/paulyjg",
+      "palette": [
+        "warm walnut wood",
+        "black-and-white geometric rug",
+        "red/coral accents",
+        "green checkered pillows",
+        "cream",
+        "amber lamp glow"
+      ],
+      "lighting": "multiple low warm sources: paper lantern floor lamp, glowing orange glass lamp on TV console, small yellow desk lamp",
+      "layout_notes": "low wood coffee table stacked with books and ceramics; floor-level cream lounger/sofa; mid-century TV console; tall cactus + trailing plants in corners; small framed art clustered on walls; cubby shelf of mugs/ceramics"
+    },
+    "seventies_wood_paneled": {
+      "source_account": "instagram.com/the.retro.rooms",
+      "palette": [
+        "knotty wood paneling",
+        "olive/green velvet",
+        "burnt orange",
+        "rainbow and orange shag",
+        "floral and geometric curtains",
+        "amber light"
+      ],
+      "lighting": "globe pendant lamps, wall sconces, tall textured table lamps with burlap shades, glowing orange tones overall",
+      "layout_notes": "tufted velvet sofa against paneled wall; shag rug; macrame plant hangers; vintage CRT TV on console; framed art on paneling; low dark wood coffee table"
+    },
+    "japanese_retro_apartment": {
+      "source_account": "instagram.com/yohan.lai (reel: 10 amazon decor finds)",
+      "palette": [
+        "white walls",
+        "light wood shelves",
+        "red/white checkered rug",
+        "bright red accents",
+        "orange lamp glow",
+        "black sofa"
+      ],
+      "lighting": "paper lantern pendant, small orange lamp, recessed ceiling light",
+      "layout_notes": "small apartment; floating light-wood shelves with trailing plants; arcade cabinet; red-framed round convex mirror as a wall statement"
+    },
+    "olive_earthy_warm": {
+      "source_account": "instagram.com/eloisepreen (colour palette post)",
+      "palette": [
+        "olive green walls and sofa",
+        "coral/orange checkered pillow",
+        "rust throw",
+        "copper textured planter",
+        "kilim rug in cream/red/blue-gray",
+        "warm wood floor"
+      ],
+      "lighting": "small mushroom-style table lamp on shelf, downlights",
+      "layout_notes": "record sleeves displayed on narrow wall shelves; kilim rug under round wood-and-glass coffee table; large palm in copper planter"
+    },
+    "retro_futurism": {
+      "source_account": "instagram.com/krop_fashion (5 styles carousel)",
+      "palette": [
+        "amber/peach walls",
+        "glowing orange",
+        "walnut wood",
+        "dark charcoal armchair",
+        "cream floor cushions",
+        "pink-red wavy rug"
+      ],
+      "lighting": "orange dome arc floor lamp, orange glow orb on coffee table, small mushroom lamps on sideboard",
+      "layout_notes": "low walnut sideboard with turntable; low rectangular coffee table; abstract geometric posters; large arched floor mirror; round convex mirror on wall"
+    },
+    "organic_mid_century": {
+      "source_account": "instagram.com/krop_fashion (5 styles carousel)",
+      "palette": [
+        "warm white walls",
+        "slatted walnut accent wall",
+        "camel/tan sofa",
+        "green velvet chairs",
+        "green knit throw",
+        "orange LED backlight"
+      ],
+      "lighting": "orange LED backlight behind TV and slatted wall, flush ceiling light",
+      "layout_notes": "round glass-top coffee table with wood legs; wood TV console under slatted wall; fiddle-leaf fig and other large plants by window"
+    },
+    "brutalism_pop": {
+      "source_account": "instagram.com/krop_fashion (5 styles carousel)",
+      "palette": [
+        "raw concrete ceiling/floor",
+        "saturated orange and red velvet",
+        "black sofa",
+        "poster wall in pink/blue/black"
+      ],
+      "lighting": "chrome arc lamp, paper mushroom floor lamp, red mushroom table lamp",
+      "layout_notes": "dense poster gallery wall; modular tufted orange sofa; chrome-and-glass coffee table; stacked wood stools; maximal color"
+    },
+    "vintage_mid_century_collector": {
+      "source_account": "instagram.com/estheticvintage (post dated Oct 22)",
+      "palette": [
+        "honey wood paneling",
+        "parquet floor",
+        "cobalt/teal ceramic accents",
+        "opal-white glow",
+        "brass"
+      ],
+      "lighting": "three opal glass globe pendants on brass rods; small multi-shade chandelier in the background",
+      "layout_notes": "bentwood loop shelving used as a freestanding room divider; ceramic owls and birds displayed on top and shelves; large rubber plant"
+    },
+    "neon_led_art_room": {
+      "source_account": "instagram.com/connors_house (reel: art piece in your home)",
+      "palette": [
+        "orange/red wash",
+        "cyan and magenta LED accents"
+      ],
+      "lighting": "coloured LED wash lighting on walls and ceiling",
+      "layout_notes": "mood lighting plus a statement art piece; low detail, atmosphere reference only"
+    }
+  },
+  "objects": [
+    {
+      "id": "lamp_akari_paper_floor",
+      "name": "Noguchi-style rice paper floor lamp",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "NogyShop Rice Paper Floor Lamp (3 shapes offered)",
+          "url": "https://www.yahoo.com/lifestyle/best-noguchi-lamp-inspired-paper-220000765.html",
+          "link_type": "roundup article with Amazon buy links",
+          "price_usd": null,
+          "height_cm": 58.4,
+          "dims_note": "23 in tall per roundup; can sit on floor or tabletop"
+        },
+        {
+          "label": "Akari-style paper floor lamp (Newegg)",
+          "url": "https://www.newegg.com/p/1CK-01CK-00191",
+          "price_usd": 146.19,
+          "height_cm": null,
+          "color_temp_k": 2700,
+          "dimmable": true
+        },
+        {
+          "label": "CMHSYTKE Rice Paper Floor Lamp (as listed on homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "link_type": "creator shop page, find under 'Home Lamps'",
+          "price_usd": 92.99,
+          "height_cm": null
+        }
+      ],
+      "blender_hint": "tall rounded paper shade (emissive, warm ~2700K) on thin 3-leg metal stand; shade is a lofted/ribbed cylinder or sphere",
+      "placement_hint": "corner beside sofa or TV console",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_akari_paper_table_pendant",
+      "name": "Large white paper lantern shade (pendant)",
+      "category": "lighting",
+      "subtype": "pendant",
+      "style_ref": [
+        "modern_cozy_maximalist",
+        "seventies_wood_paneled"
+      ],
+      "candidates": [
+        {
+          "label": "Henjjras white round paper lamp shade 50 cm (homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": 32.9,
+          "diameter_cm": 50
+        },
+        {
+          "label": "Henjjras large white oblate pendant shade 55.5 cm (homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": null,
+          "diameter_cm": 55.5
+        }
+      ],
+      "blender_hint": "sphere / flattened sphere with emissive warm material, hung on cord; several at different heights match the retro.rooms globe-pendant look",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_orange_donut_sconce",
+      "name": "Orange donut wall sconce (plug-in)",
+      "category": "lighting",
+      "subtype": "wall_sconce",
+      "style_ref": [
+        "modern_cozy_maximalist",
+        "seventies_wood_paneled"
+      ],
+      "candidates": [
+        {
+          "label": "Bofea Modern Orange Donut Lamp, plug-in (homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": 89.99
+        },
+        {
+          "label": "Lumens orange plug-in wall lights (browse)",
+          "url": "https://www.lumens.com/plug-in-wall-lights/orange-modern/",
+          "price_usd": null
+        },
+        {
+          "label": "Wayfair mid-century plug-in sconce with round shade (brass/black)",
+          "url": "https://www.wayfair.ca/Ebern-Designss-Kandace-Collection-X13251293.html",
+          "price_usd": null
+        }
+      ],
+      "blender_hint": "torus/ring shade on a short wall arm; emissive orange; plug-in so cord drops to outlet",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_orange_mushroom_table",
+      "name": "Orange glass mushroom table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "style_ref": [
+        "seventies_wood_paneled",
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "Gumdrop Orange Glass Mushroom Lamp 13.5 in, dimmable (Etsy)",
+          "url": "https://www.etsy.com/listing/4470245239",
+          "price_usd": 68.99,
+          "height_cm": 34.3
+        },
+        {
+          "label": "Valencia Floor Lamp (Target) - mushroom style",
+          "url": "https://www.yahoo.com/lifestyle/mushroom-lamps-retro-70s-lighting-162949263.html",
+          "link_type": "roundup article",
+          "price_usd": 75.99
+        },
+        {
+          "label": "Metal Dome Table Lamp, orange or cobalt (Overstock)",
+          "url": "https://www.yahoo.com/lifestyle/mushroom-lamps-retro-70s-lighting-162949263.html",
+          "link_type": "roundup article",
+          "price_usd": 113.49,
+          "height_cm": 38.1
+        },
+        {
+          "label": "Real 1970s orange mushroom lamps (vintage)",
+          "url": "https://www.1stdibs.com/buy/orange-mushroom-lamps",
+          "price_usd": null
+        },
+        {
+          "label": "Space Age orange glass mushroom lamp, 1970s (Chairish)",
+          "url": "https://chairish.com/product/21920514/space-age-orange-mushroom-lamp-1970s",
+          "price_usd": null,
+          "height_cm": 24.5,
+          "diameter_cm": 15,
+          "dims_note": "vintage, European plug - needs adapter or rewire"
+        }
+      ],
+      "blender_hint": "revolved profile (stem + dome), emissive orange glass; warm glow on console/side table",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_arc_floor",
+      "name": "Arc floor lamp with marble base",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "75 in tall dimmable arc floor lamp, marble base, beige (homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": null,
+          "height_cm": 190.5
+        }
+      ],
+      "blender_hint": "boxy marble base + curved arm + shade; arc overhang over sofa/coffee table",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_ball_night_light",
+      "name": "LED ball night light (RGB)",
+      "category": "lighting",
+      "subtype": "accent",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "BLUEYE 6 in LED ball night light, remote, rechargeable (homewithpauly Linktree)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": 35.99,
+          "diameter_cm": 15.2
+        }
+      ],
+      "blender_hint": "small emissive sphere, color adjustable",
+      "status": "candidate"
+    },
+    {
+      "id": "rug_op_art_charcoal",
+      "name": "Jonathan Adler Op Art Charcoal tufted rug (Ruggable)",
+      "category": "rug",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "Ruggable Jonathan Adler Op Art Charcoal tufted rug, 8x10 ft",
+          "url": "https://ruggable.com/products/jonathan-adler-op-art-charcoal-tufted-rug",
+          "price_usd": null,
+          "size_cm": [
+            243.8,
+            304.8
+          ],
+          "dims_note": "8x10 ft is the size in the creator's link; other sizes exist"
+        }
+      ],
+      "blender_hint": "flat plane with black/white geometric texture; the creator's rug is the black-and-white pattern seen under the coffee table",
+      "status": "candidate"
+    },
+    {
+      "id": "sofa_floor_lounger",
+      "name": "Cream floor-level lounger / sofa",
+      "category": "seating",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "Houndsy (brand listed on homewithpauly Linktree - exact model not confirmed)",
+          "url": "https://linktr.ee/paulyjg",
+          "price_usd": null,
+          "dims_note": "model unconfirmed; look up on Houndsy before modeling"
+        }
+      ],
+      "blender_hint": "low, soft rounded blocks; cream fabric; add checkered green + orange/red accent pillows",
+      "status": "candidate"
+    },
+    {
+      "id": "chair_cowhide_lounge",
+      "name": "Cowhide lounge chair and ottoman",
+      "category": "seating",
+      "style_ref": [
+        "modern_cozy_maximalist",
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "homewithpauly vintage-store reel (iconic lounge chair covered in cowhide)",
+      "blender_hint": "molded lounge chair + ottoman with brown/white cow-print texture",
+      "status": "reference_only"
+    },
+    {
+      "id": "sofa_tufted_velvet_olive",
+      "name": "Tufted olive/green velvet sofa",
+      "category": "seating",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms (vintage finds; thrift/Facebook Marketplace style)",
+      "blender_hint": "tufted back and seat, low profile, olive velvet; pair with burnt-orange throw",
+      "status": "reference_only"
+    },
+    {
+      "id": "rug_shag_rainbow",
+      "name": "Rainbow / orange shag rug",
+      "category": "rug",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms",
+      "blender_hint": "plane with high-pile fur/hair particle material or bump map; rainbow stripe or orange swirl",
+      "status": "reference_only"
+    },
+    {
+      "id": "decor_macrame_hanger",
+      "name": "Macrame plant hanger",
+      "category": "decor",
+      "style_ref": [
+        "seventies_wood_paneled",
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms and homewithpauly (trailing plants)",
+      "blender_hint": "rope knots + hanging pot; ceiling- or wall-mounted",
+      "status": "reference_only"
+    },
+    {
+      "id": "tv_crt_vintage",
+      "name": "Vintage CRT TV on wood console",
+      "category": "electronics",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms",
+      "blender_hint": "boxy wood-cased CRT with curved screen",
+      "status": "reference_only"
+    },
+    {
+      "id": "wall_wood_paneling",
+      "name": "Knotty wood wall paneling",
+      "category": "surface",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms (nearly every shot)",
+      "blender_hint": "wood plank texture on walls; warm brown with orange cast",
+      "status": "reference_only"
+    },
+    {
+      "id": "decor_curtains_floral_geo",
+      "name": "Large floral / geometric 70s curtains",
+      "category": "decor",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "candidates": [],
+      "observed_in": "the.retro.rooms (floral prints; hexagon/orange geometric prints)",
+      "blender_hint": "cloth sim or pleated plane with pattern texture; orange, brown, cream, teal accents",
+      "status": "reference_only"
+    },
+    {
+      "id": "lamp_strandad_floor",
+      "name": "Rice paper floor lamp",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "candidates": [
+        {
+          "label": "IKEA STRANDAD",
+          "url": "https://www.ikea.com/se/sv/p/strandad-golvlampa-vit-svart-30566737/",
+          "price_sek": 109,
+          "socket": "E27 (recommended bulb)",
+          "height_cm": 112,
+          "diameter_cm": 21
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "shade_gullsudare",
+      "name": "Paper ball ceiling shade",
+      "category": "lighting",
+      "subtype": "pendant",
+      "candidates": [
+        {
+          "label": "IKEA GULLSUDARE 45 cm",
+          "url": "https://www.ikea.com/se/sv/p/gullsudare-taklampskaerm-vit-handgjord-90603869/",
+          "price_sek": 39,
+          "socket": null,
+          "diameter_cm": 45,
+          "notes": "cord set sold separately; 70 cm version 99 kr"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "shade_risbyn",
+      "name": "Onion-shaped paper ceiling shade",
+      "category": "lighting",
+      "subtype": "pendant",
+      "candidates": [
+        {
+          "label": "IKEA RISBYN",
+          "url": "https://www.ikea.com/se/sv/p/risbyn-taklampskaerm-loekformad-vit-10404091/",
+          "price_sek": 199,
+          "socket": null,
+          "height_cm": 64,
+          "diameter_cm": 57,
+          "notes": "cord set sold separately"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_backnate",
+      "name": "Flower-like paper table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "IKEA BACKNATE",
+          "url": "https://www.ikea.com/se/sv/p/baecknate-bordslampa-vit-90583499/",
+          "price_sek": 159,
+          "socket": "E14",
+          "height_cm": 50,
+          "diameter_cm": 32,
+          "notes": "Family price; regular 199"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_vindkraft",
+      "name": "Paper pulp dome table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "IKEA VINDKRAFT",
+          "url": "https://www.ikea.com/se/sv/p/vindkraft-bordslampa-vit-formpressad-pappersmassa-20492803/",
+          "price_sek": 279,
+          "socket": "E14",
+          "height_cm": 46,
+          "diameter_cm": 35,
+          "notes": "Family price; regular 349"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_varmblixt",
+      "name": "Orange glass donut lamp, table or wall",
+      "category": "lighting",
+      "subtype": "wall_sconce",
+      "candidates": [
+        {
+          "label": "IKEA VARMBLIXT 30 cm",
+          "url": "https://www.ikea.com/se/sv/p/varmblixt-led-bord-vaegglampa-orange-glas-rund-80499199/",
+          "price_sek": 479,
+          "socket": "built-in LED, 85 lm (no Hue bulb)",
+          "height_cm": 11,
+          "diameter_cm": 30,
+          "notes": "Family price; regular 599; cord 2 m"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_manalg",
+      "name": "Woven grass wall lamp",
+      "category": "lighting",
+      "subtype": "wall_sconce",
+      "candidates": [
+        {
+          "label": "IKEA MANALG",
+          "url": "https://www.ikea.com/se/sv/p/manalg-vaegglampa-starrgraes-handgjord-60483892/",
+          "price_sek": 299,
+          "socket": "E27",
+          "height_cm": 29,
+          "width_cm": 35,
+          "notes": "cord 2.2 m, pull switch"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_spetsboj",
+      "name": "Small orange metal table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "IKEA SPETSBOJ",
+          "url": "https://www.ikea.com/se/sv/p/spetsboj-bordslampa-dimbar-orange-10643317/",
+          "price_sek": 119,
+          "socket": "E14",
+          "height_cm": 22,
+          "diameter_cm": 12,
+          "notes": "Family price; regular 149"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_simrishamn",
+      "name": "Double opal globe table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "IKEA SIMRISHAMN",
+          "url": "https://www.ikea.com/se/sv/p/simrishamn-bordslampa-foerkromad-opalvit-glas-00437676/",
+          "price_sek": 399,
+          "socket": "2 x E14",
+          "height_cm": 42,
+          "width_cm": 30,
+          "notes": "Family price; regular 499"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_ps2026_uplight",
+      "name": "Dark red floor uplight",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "candidates": [
+        {
+          "label": "IKEA PS 2026",
+          "url": "https://www.ikea.com/se/sv/p/ikea-ps-2026-golvlampa-uppljus-moerkroed-40608505/",
+          "price_sek": 599,
+          "socket": "GU10",
+          "height_cm": 182,
+          "notes": "also yellow and blue"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_skottorp_arc",
+      "name": "Arched floor lamp (no marble)",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "candidates": [
+        {
+          "label": "IKEA SKOTTORP / SKAFTET",
+          "url": "https://www.ikea.com/se/en/p/skottorp-skaftet-floor-lamp-arched-light-grey-s49385987",
+          "price_sek": 998,
+          "socket": "E27 (recommended bulb)",
+          "height_cm": 214,
+          "width_cm": 173,
+          "notes": "very large for this room"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_regnskur_arc",
+      "name": "Turquoise pleated arched floor lamp",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "candidates": [
+        {
+          "label": "IKEA REGNSKUR / SKAFTET",
+          "url": "https://www.ikea.com/se/en/p/regnskur-skaftet-floor-lamp-arched-turquoise-black-s79527773",
+          "price_sek": 1098,
+          "socket": "E27 (recommended bulb)",
+          "notes": "size not shown"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_solo_orange",
+      "name": "Tall orange table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "PR Home Solo 55 cm (Bygghemma)",
+          "url": "https://www.bygghemma.se/inredning-och-belysning/belysning/lampor/bordslampa/bordsslampa-pr-home-solo-med-lampskarm-i-tyg-55-cm/p-2044041-2044045",
+          "price_sek": 721,
+          "socket": "E27",
+          "height_cm": 55,
+          "diameter_cm": 30,
+          "notes": "page text conflicts on colour (says white shade): check photo"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_romanoro",
+      "name": "Small orange ceramic table lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "Eglo Romanoro (Bauhaus)",
+          "url": "https://www.bauhaus.se/bordslampa-eglo-romanoro-orange",
+          "price_sek": 209.25,
+          "socket": "E14",
+          "height_cm": 25,
+          "diameter_cm": 12,
+          "notes": "offer to 30 Nov; regular 279"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_mushi",
+      "name": "White glass mushroom lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "Aneta Mushi large (Bauhaus)",
+          "url": "https://www.bauhaus.se/bordslampa-aneta-lighting-mushi-stor-e27-vit",
+          "price_sek": 1095,
+          "socket": "E27",
+          "height_cm": 28,
+          "diameter_cm": 22.5
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_svamp_northlight",
+      "name": "Large white mushroom lamp",
+      "category": "lighting",
+      "subtype": "table_lamp",
+      "candidates": [
+        {
+          "label": "Northlight Svamplampa (Clas Ohlson)",
+          "url": "https://www.clasohlson.com/se/p/36-9281",
+          "price_sek": 199.9,
+          "socket": "2 x E27",
+          "height_cm": 40,
+          "diameter_cm": 31,
+          "notes": "shown out of stock"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_lava",
+      "name": "Lava lamp",
+      "category": "lighting",
+      "subtype": "accent",
+      "candidates": [
+        {
+          "label": "Northlight 39 cm (Clas Ohlson)",
+          "url": "https://www.clasohlson.com/se/p/10-2-150",
+          "price_sek": 299,
+          "socket": "built-in LED (no Hue bulb)",
+          "height_cm": 39,
+          "diameter_cm": 11.5,
+          "notes": "shown out of stock"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_govee_corner",
+      "name": "RGB corner floor lamp",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [
+        {
+          "label": "Govee RGBIC Floor Lamp Basic (homewithpauly Linktree)",
+          "url": "https://www.amazon.com/dp/B099WTN2TR",
+          "price_usd": null,
+          "socket": "built-in LED (not a Hue bulb)"
+        }
+      ],
+      "added": "2026-11-28",
+      "status": "candidate"
+    },
+    {
+      "id": "mirror_red_convex_round",
+      "name": "Red-framed round convex mirror (security-mirror hack)",
+      "category": "decor",
+      "subtype": "wall_mirror",
+      "style_ref": [
+        "japanese_retro_apartment",
+        "retro_futurism"
+      ],
+      "candidates": [
+        {
+          "label": "RELIANCER 24\" convex security mirror (the Amazon listing shown in the reel; exact page not opened)",
+          "url": "https://www.amazon.com/s?k=RELIANCER+24+convex+security+mirror",
+          "price_usd": null,
+          "diameter_cm": 61,
+          "dims_note": "24 in per listing title shown in reel; red outdoor frame - check indoor use/finish"
+        },
+        {
+          "label": "Pro-Series convex safety mirror, 24 in diameter (Zoro)",
+          "url": "https://zoro.com/pro-series-convex-safety-mirror-24-diameter-iocm24/i/G3848416",
+          "price_usd": 72.39,
+          "diameter_cm": 61
+        },
+        {
+          "label": "24 in wide-angle security convex PC mirror (eBay)",
+          "url": "https://www.ebay.com/itm/405272407073",
+          "price_usd": 52.41,
+          "diameter_cm": 61
+        }
+      ],
+      "blender_hint": "shallow spherical cap, mirror/metallic material with high reflectivity, thick red rim; wall-mounted",
+      "placement_hint": "on a corner or wall above a shelf so it reflects the room",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_arc_orange_dome",
+      "name": "Orange dome arc floor lamp",
+      "category": "lighting",
+      "subtype": "floor_lamp",
+      "style_ref": [
+        "retro_futurism",
+        "brutalism_pop"
+      ],
+      "candidates": [
+        {
+          "label": "Orange arc floor lamp (1stDibs, vintage)",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/orange-arc-floor-lamp/id-f_15553101",
+          "price_usd": 2250.31
+        },
+        {
+          "label": "Orange arc floor lamp by Cosack, 1972 (listed on 1stDibs 'italian orange floor lamp' page)",
+          "url": "https://www.1stdibs.com/buy/italian-orange-floor-lamp",
+          "price_usd": null
+        },
+        {
+          "label": "Modernist chrome arc floor lamp, 74 in H x 60 in W x 10.5 in D (1stDibs) - same arc shape, needs an orange dome",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/chrome-arc-floor-lamp/id-f_406449/",
+          "price_usd": null,
+          "height_cm": 188,
+          "width_cm": 152,
+          "depth_cm": 26.7
+        }
+      ],
+      "blender_hint": "weighted base + long chrome arc + hemispherical emissive orange shade (translucent plastic/glass); arc overhangs coffee table",
+      "placement_hint": "behind or beside sofa with the dome over the coffee table",
+      "status": "candidate"
+    },
+    {
+      "id": "sofa_modular_orange_tufted",
+      "name": "Modular tufted orange velvet sofa",
+      "category": "seating",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "candidates": [
+        {
+          "label": "Modern Orange Velvet Upholstered Large Modular Sectional Sofa (Overstock), ottoman included",
+          "url": "https://www.overstock.com/products/modern-orange-velvet-upholstered-large-modular-sectional-sofa-34850908",
+          "price_usd": null,
+          "size_cm": [
+            264,
+            176,
+            66
+          ],
+          "dims_note": "103.95 W x 69.3 D x 26 H in per listing"
+        },
+        {
+          "label": "B&B Italia Camaleonda in orange velvet (the original it resembles; 1stDibs)",
+          "url": "https://www.1stdibs.com/furniture/seating/sofas/bb-italia-orange-velvet-camaleonda-sofa-mario-bellini/id-f_42999332",
+          "price_usd": 23285.56,
+          "dims_note": "designer original, shown only as the style reference"
+        }
+      ],
+      "blender_hint": "chunky pillowy blocks with deep tufting; bevel + subdivision; orange velvet material with sheen",
+      "status": "candidate"
+    },
+    {
+      "id": "sofa_modular_green_velvet",
+      "name": "Modular tufted green velvet sofa + ottoman",
+      "category": "seating",
+      "style_ref": [
+        "olive_earthy_warm",
+        "organic_mid_century"
+      ],
+      "candidates": [
+        {
+          "label": "Camaleonda-style modular velvet sofa + ottoman, emerald green (AptDeco, reproduction)",
+          "url": "https://www.aptdeco.com/product/camaleonda-style-modular-velvet-sofa-ottoman-1",
+          "price_usd": 4100.0,
+          "dims_note": "size not stated in snippet"
+        }
+      ],
+      "observed_in": "eloisepreen olive-green sofa with coral checkered pillow",
+      "blender_hint": "boxy cushions with piping, olive velvet; swap with orange variant to compare color",
+      "status": "candidate"
+    },
+    {
+      "id": "sofa_red_pillow_lounger",
+      "name": "Red low pillowy lounge seat (Togo-style)",
+      "category": "seating",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Brutalism Pop room; looks like a Togo-style seat (unconfirmed)",
+      "blender_hint": "folded-tube pillow seat close to the floor, red velvet",
+      "status": "reference_only"
+    },
+    {
+      "id": "table_coffee_round_glass_teak",
+      "name": "Round teak and glass coffee table (Astro-style)",
+      "category": "table",
+      "subtype": "coffee_table",
+      "style_ref": [
+        "olive_earthy_warm",
+        "organic_mid_century"
+      ],
+      "candidates": [
+        {
+          "label": "G Plan Astro round coffee table, teak and glass, 1960s (1stDibs)",
+          "url": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/vintage-mid-century-1960s-g-plan-round-astro-coffee-table-teak-glass-mcm/id-f_31388062",
+          "price_usd": 730.42,
+          "diameter_cm": 85,
+          "height_cm": 46,
+          "dims_note": "33.47 in dia x 18.12 in tall"
+        },
+        {
+          "label": "Round Astro Victor Wilkins for G Plan (1stDibs)",
+          "url": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/round-astro-victor-wilkins-g-plan-coffee-table/id-f_37062402",
+          "price_usd": 941.33
+        },
+        {
+          "label": "G-Plan Teak Astro coffee table (Chairish)",
+          "url": "https://www.chairish.com/product/33749542/g-plan-astro-coffee-table-1960s-mcm-in-teak",
+          "price_usd": null
+        }
+      ],
+      "observed_in": "eloisepreen post: round wood-and-glass table with curved legs; looks similar to Astro but not confirmed",
+      "blender_hint": "inset round glass top on curved cross-shaped teak base",
+      "status": "candidate"
+    },
+    {
+      "id": "cushion_checkered_coral",
+      "name": "Coral/white checkered pillow",
+      "category": "decor",
+      "style_ref": [
+        "olive_earthy_warm",
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [],
+      "observed_in": "eloisepreen sofa; also the green checkered pillows on homewithpauly's lounger",
+      "blender_hint": "square pillow with checker texture, slightly puffy",
+      "status": "reference_only"
+    },
+    {
+      "id": "rug_kilim_geometric",
+      "name": "Kilim-style geometric rug with fringe",
+      "category": "rug",
+      "style_ref": [
+        "olive_earthy_warm"
+      ],
+      "candidates": [],
+      "observed_in": "eloisepreen post (cream, red, blue-gray, ochre diamonds)",
+      "blender_hint": "plane with kilim texture; fringe as short strips on short edges",
+      "status": "reference_only"
+    },
+    {
+      "id": "rug_checkered_red_white",
+      "name": "Red and white checkered rug",
+      "category": "rug",
+      "style_ref": [
+        "japanese_retro_apartment"
+      ],
+      "candidates": [],
+      "observed_in": "yohan.lai reel (seen in the convex mirror's reflection)",
+      "blender_hint": "checker texture, red/cream, medium pile",
+      "status": "reference_only"
+    },
+    {
+      "id": "rug_wavy_lines_retro",
+      "name": "Wavy-line retro rug (pink/red on olive)",
+      "category": "rug",
+      "style_ref": [
+        "retro_futurism"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Retro Futurism room",
+      "blender_hint": "plane with curvy parallel-line pattern, soft pile",
+      "status": "reference_only"
+    },
+    {
+      "id": "wall_slatted_wood_backlit",
+      "name": "Slatted wood accent wall with orange LED backlight",
+      "category": "surface",
+      "style_ref": [
+        "organic_mid_century"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Organic Mid-Century room, behind the TV",
+      "blender_hint": "vertical wood slats on a panel; emissive orange strip along edge/behind TV",
+      "status": "reference_only"
+    },
+    {
+      "id": "chair_green_velvet_accent",
+      "name": "Green velvet accent chairs (pair)",
+      "category": "seating",
+      "style_ref": [
+        "organic_mid_century"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Organic Mid-Century room, by the window with small round side table",
+      "blender_hint": "curved low-back chair, wood tapered legs, green velvet",
+      "status": "reference_only"
+    },
+    {
+      "id": "decor_poster_gallery_wall",
+      "name": "Poster gallery wall",
+      "category": "decor",
+      "style_ref": [
+        "brutalism_pop",
+        "retro_futurism"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Brutalism Pop and Retro Futurism rooms (abstract/geometric and graphic posters)",
+      "blender_hint": "framed rectangles in assorted sizes; swap in your own images as textures",
+      "status": "reference_only"
+    },
+    {
+      "id": "storage_sideboard_walnut_low",
+      "name": "Low walnut sideboard / record console",
+      "category": "storage",
+      "style_ref": [
+        "retro_futurism",
+        "modern_cozy_maximalist"
+      ],
+      "candidates": [],
+      "observed_in": "krop_fashion Retro Futurism room (turntable on top, small lamps)",
+      "blender_hint": "long low box on tapered legs, walnut texture, sliding doors",
+      "status": "reference_only"
+    },
+    {
+      "id": "planter_copper_textured",
+      "name": "Textured copper/bronze planter with palm",
+      "category": "decor",
+      "style_ref": [
+        "olive_earthy_warm"
+      ],
+      "candidates": [],
+      "observed_in": "eloisepreen post",
+      "blender_hint": "tall cylinder with dimpled pattern, metallic copper",
+      "status": "reference_only"
+    },
+    {
+      "id": "clock_flip_black_chrome",
+      "name": "Black analog flip-calendar desk clock on chrome stand (looks like Twemco)",
+      "category": "decor",
+      "style_ref": [
+        "japanese_retro_apartment"
+      ],
+      "observed_in": "obsession.salect reel 'Things in My Home Drop 2'",
+      "candidates": [
+        {
+          "label": "Twemco AL-30 alarm flip clock (Time Will Flip via Remodelista)",
+          "url": "https://www.remodelista.com/products/twemco-alarm-flip-clock-al-30/",
+          "price_usd": 189.0,
+          "dimensions_stated": "200 x 105 x 75 mm"
+        },
+        {
+          "label": "Twemco AL30 black (Monocle)",
+          "url": "https://monocle.com/shop/product/al30-alarm-flip-clock",
+          "price_usd": null,
+          "dimensions_stated": "20 x 10.5 x 7.5 cm"
+        },
+        {
+          "label": "Twemco AL-30 (Retrospekt, orange listed)",
+          "url": "https://retrospekt.com/products/twemco-al-30-analog-flip-clock",
+          "price_usd": 129.0,
+          "dimensions_stated": "200 x 105 x 75 mm"
+        },
+        {
+          "label": "Twemco Analog Calendar Flip Wall Clock, black (HipVan; price not converted)",
+          "url": "https://www.hipvan.com/products/twemco-analog-calendar-flip-wall-clock-black",
+          "price_usd": null
+        }
+      ],
+      "blender_hint": "rounded-rect black box, white-numbered dial with red second hand, flip-calendar window at right, chrome tube stand",
+      "status": "candidate",
+      "note": "The reel clock has a round dial plus a calendar window, which may be the analog-calendar model rather than the AL-30. Check before ordering."
+    },
+    {
+      "id": "lamp_balloon_dog_led",
+      "name": "Balloon dog LED lamp (clear body, coloured light)",
+      "category": "lamp",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "observed_in": "thepreluv reel ('I need that dog lamp'), red/blue/pink/yellow versions",
+      "candidates": [
+        {
+          "label": "Lexon x Jeff Koons Balloon Dog LED Lamp (MoMA Design Store)",
+          "url": "https://store.moma.org/products/jeff-koons-balloon-dog-led-lamp",
+          "price_usd": 750.0,
+          "dimensions_stated": "11in x 4in (The Broad listing)"
+        },
+        {
+          "label": "Balloon Dog Lamp Chromatic, 2026 limited edition, 4 colours (Lexon)",
+          "url": "https://lexon-design.com/us/balloon-dog-lamp-chromatic",
+          "price_usd": 800.0
+        },
+        {
+          "label": "Balloon Dog Light, silicone LED, red or blue (Vat19), cheaper lookalike",
+          "url": "https://vat19.com/item/balloon-dog-light",
+          "price_usd": null
+        }
+      ],
+      "blender_hint": "glossy transparent balloon-dog form with an internal emissive tint; colour is a material variant (red, blue, pink, gold)",
+      "status": "candidate"
+    },
+    {
+      "id": "lamp_globe_pendant_trio_brass",
+      "name": "Three opal-glass globe pendants on brass rods",
+      "category": "lamp",
+      "style_ref": [
+        "vintage_mid_century_collector",
+        "seventies_wood_paneled"
+      ],
+      "observed_in": "estheticvintage post, hanging inside the bentwood shelf",
+      "candidates": [
+        {
+          "label": "Mid-century modern globe cluster pendant, brass or nickel rods, opal glass (Shades of Light)",
+          "url": "https://shadesoflight.com/products/midcentury-modern-pendant",
+          "price_usd": null
+        },
+        {
+          "label": "AllModern Cathy 3-light linear pendant, brushed brass, white opal glass",
+          "url": "https://www.allmodern.com/AllModern--Cathy-3-Light-Linear-Pendant-Brushed-Brass-Finish-White-Opal-Glass-Shades-X118084493-L6087-K~A000401041.html",
+          "price_usd": null
+        },
+        {
+          "label": "Vintage Italian pendant, brass and opaline globes (1stDibs)",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/mid-century-italian-pendant-brass-opaline-glass-globes/id-f_42144422",
+          "price_usd": 2800.0
+        }
+      ],
+      "blender_hint": "three white emissive spheres at staggered heights on thin brass rods from one canopy",
+      "status": "candidate"
+    },
+    {
+      "id": "shelf_bentwood_loop_divider",
+      "name": "Bentwood loop shelving unit / room divider with open cut-outs",
+      "category": "storage",
+      "style_ref": [
+        "vintage_mid_century_collector"
+      ],
+      "observed_in": "estheticvintage post (caption mentions a Jack Haywood piece; caption is cut off)",
+      "candidates": [],
+      "blender_hint": "rounded-rectangle walnut-toned bentwood frame, two open bays plus shelved bay; pendants hang in the right bay",
+      "status": "reference_only"
+    },
+    {
+      "id": "decor_ceramic_owls_blue",
+      "name": "Cobalt/teal glazed ceramic owl and bird figures",
+      "category": "decor",
+      "style_ref": [
+        "vintage_mid_century_collector"
+      ],
+      "observed_in": "estheticvintage post",
+      "candidates": [],
+      "blender_hint": "two tall owl-shaped vases plus small birds, glossy blue-green glaze",
+      "status": "reference_only"
+    },
+    {
+      "id": "chair_togo_bean_lounger_white",
+      "name": "L-shaped Togo-style lounger, white teddy/bouclé",
+      "category": "seating",
+      "style_ref": [
+        "modern_cozy_maximalist"
+      ],
+      "observed_in": "444leafhome reel (Amazon listing for YVDNHP shown on screen: 39x32x26 in, 25 lb foam, teddy velvet, anti-slip base)",
+      "dimensions_cm": {
+        "w": 99,
+        "d": 81,
+        "h": 66,
+        "source": "39x32x26 in stated in the screenshot of the listing"
+      },
+      "candidates": [
+        {
+          "label": "YVDNHP L-shaped memory foam Togo lounger (Amazon; search link, exact page not opened)",
+          "url": "https://www.amazon.com/s?k=YVDNHP+bean+bag+chair+L-shaped+togo+lounger+white",
+          "price_usd": null,
+          "dimensions_stated": "39x32x26 in"
+        },
+        {
+          "label": "Large corduroy Togo-style bean bag chair (Wayfair)",
+          "url": "https://www.wayfair.com/p/pdp/-w118413407.html",
+          "price_usd": 106.99
+        },
+        {
+          "label": "Mofit Home TOGO chair, suede, white (Walmart)",
+          "url": "https://www.walmart.com/ip/Mofit-Home-TOGO-Chair-Suede-Armless-Bean-Bag-Chair-Lounger-White/5332470335",
+          "price_usd": 499.0
+        }
+      ],
+      "blender_hint": "low ridged L-shaped foam lounger, no legs, soft bevels; fabric material variant (white teddy)",
+      "status": "candidate"
+    },
+    {
+      "id": "clock_wall_orange_pill",
+      "name": "Orange pill/oval wall clock with white face",
+      "category": "decor",
+      "style_ref": [
+        "retro_futurism"
+      ],
+      "observed_in": "homewithpauly reel 'Cozy Homebody Black Friday Gift Guide'",
+      "candidates": [
+        {
+          "label": "Closest found: Infinity Instruments 9.5in retro round orange clock (Target). Round, not oval.",
+          "url": "https://www.target.com/p/9-5-34-retro-metal-wall-clock-orange-infinity-instruments/-/A-84736880",
+          "price_usd": 34.99,
+          "dimensions_stated": "9.5 in"
+        },
+        {
+          "label": "Closest found: Infinity Instruments 9.25in square retro orange clock (Home Depot). Square, not oval.",
+          "url": "https://www.homedepot.com/p/322589693",
+          "price_usd": 21.99,
+          "dimensions_stated": "9.25 in"
+        }
+      ],
+      "blender_hint": "rounded oval case in burnt orange, off-white face, orange numerals and hands",
+      "status": "candidate",
+      "note": "Exact clock not identified. The links are the nearest orange retro clocks, not the same product. The creator says links come via comment 'Gift' on the reel."
+    },
+    {
+      "id": "lamp_pink_flower_table",
+      "name": "Small pink flower-shaped table lamp (low confidence)",
+      "category": "lamp",
+      "style_ref": [
+        "japanese_retro_apartment"
+      ],
+      "observed_in": "tiny reflection in yohan.lai's red convex mirror reel; not clearly visible",
+      "candidates": [],
+      "blender_hint": "small pink glowing bloom shape on a thin stem; confirm on yohan.lai's own post before using",
+      "status": "reference_only"
+    },
+    {
+      "id": "art_poster_dark_framed",
+      "name": "Large black-framed dark poster on white stone wall",
+      "category": "wall_art",
+      "style_ref": [
+        "brutalism_pop"
+      ],
+      "observed_in": "artecollective_ sponsored ad ('Turing' poster)",
+      "candidates": [],
+      "blender_hint": "tall portrait black frame, dark matte print; swap the texture per poster",
+      "status": "reference_only",
+      "note": "This is an ad, kept only as a framed-poster size reference."
+    },
+    {
+      "id": "bench_diy_wood_slab",
+      "name": "DIY long wood bench / sofa-back console with finger slot",
+      "category": "furniture",
+      "style_ref": [
+        "seventies_wood_paneled"
+      ],
+      "observed_in": "trashboy_nyc reel ('Every couch needs this')",
+      "candidates": [],
+      "blender_hint": "long thick plank on two slab legs, warm stained pine, slot cut near one end",
+      "status": "reference_only"
+    },
+    {
+      "id": "lighting_led_wall_wash",
+      "name": "Coloured LED wall/ceiling wash lighting",
+      "category": "lighting_effect",
+      "style_ref": [
+        "neon_led_art_room"
+      ],
+      "observed_in": "connors_house reel",
+      "candidates": [],
+      "blender_hint": "emissive strip lights or area lights in orange, cyan and magenta along wall/ceiling edges",
+      "status": "reference_only"
+    }
+  ]
+}

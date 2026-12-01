@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Board</title>
+<style>
+/* Layout: sticky filter bar, then a grid of item cards; style references sit in a collapsible band at the top. */
+:root{--bg:#f3ece0;--panel:#fffaf2;--ink:#2e1f12;--mute:#76624d;--line:#dccdb6;--accent:#b84a17;--olive:#5f6428;--onaccent:#fff7ec;
+--display:'Fraunces',Georgia,serif;--body:'DM Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b120b;--panel:#2a1b10;--ink:#f0e3cf;--mute:#b39c82;--line:#45301f;--accent:#e9773a;--olive:#a9a84b;--onaccent:#1b120b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b120b;--panel:#2a1b10;--ink:#f0e3cf;--mute:#b39c82;--line:#45301f;--accent:#e9773a;--olive:#a9a84b;--onaccent:#1b120b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--body);padding:0 max(16px,env(safe-area-inset-left,0px)) 4rem max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,5vw,2.8rem);margin:1.6rem 0 .3rem;line-height:1.05}
+header p{color:var(--mute);margin:0 0 1rem;max-width:62ch}
+.bar{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);padding:.6rem 0;z-index:5;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.4rem .6rem}
+input{flex:1;min-width:10rem}
+button{cursor:pointer}
+button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent);font-weight:700}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#count{color:var(--mute);margin-left:auto}
+details.refs{margin:1rem 0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem}
+details.refs summary{cursor:pointer;font-weight:700}
+.refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem;margin-top:.8rem}
+.ref{border-top:2px solid var(--olive);padding-top:.4rem;min-width:0}
+.ref h3{margin:0 0 .2rem;font-size:.95rem;overflow-wrap:anywhere}
+.ref p{margin:.2rem 0;font-size:.82rem;color:var(--mute);overflow-wrap:anywhere}
+.sw{display:flex;flex-wrap:wrap;gap:.25rem;margin:.3rem 0}
+.sw span{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:0 .45rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;margin-top:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.8rem .9rem;display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.card h2{margin:0;font-family:var(--display);font-size:1.1rem;line-height:1.2;overflow-wrap:anywhere}
+.meta{display:flex;gap:.3rem;flex-wrap:wrap}
+.tag{font-size:.7rem;border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:0 .5rem}
+.tag.st{border-color:var(--olive);color:var(--olive);font-weight:700}
+.tag.st.reference_only{border-color:var(--mute);color:var(--mute)}
+.hint{font-size:.82rem;color:var(--mute);overflow-wrap:anywhere}
+ul.cands{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.cands li{border-top:1px solid var(--line);padding-top:.35rem;font-size:.86rem;min-width:0}
+.cands a{color:var(--accent);overflow-wrap:anywhere}
+.px{font-weight:700;font-variant-numeric:tabular-nums;margin-left:.3rem}
+.sub{display:block;color:var(--mute);font-size:.76rem;overflow-wrap:anywhere}
+.empty{color:var(--mute);font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Room Board</h1>
+<p id="intro">Loading the catalog.</p>
+</header>
+<details class="refs" id="refs"><summary>Style references</summary><div class="refgrid" id="refgrid"></div></details>
+<div class="bar">
+<input id="q" type="search" placeholder="Search items, shops, notes" aria-label="Search">
+<select id="cat" aria-label="Category"><option value="">All categories</option></select>
+<select id="ref" aria-label="Style reference"><option value="">All styles</option></select>
+<button id="cand" class="on" aria-pressed="true">Candidates</button>
+<button id="only" aria-pressed="false">Reference only</button>
+<span id="count" aria-live="polite"></span>
+</div>
+<main class="grid" id="grid"></main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const nice=s=>String(s||'').replace(/_/g,' ');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let data=null,showCand=true,showRef=false;
+function price(c){const p=[];if(c.price_sek!=null)p.push(Number(c.price_sek).toLocaleString('sv-SE')+' kr');if(c.price_usd!=null)p.push('$'+c.price_usd);return p.join(' · ')}
+function dims(c){const p=[];if(c.height_cm)p.push('H '+c.height_cm);if(c.width_cm)p.push('W '+c.width_cm);if(c.depth_cm)p.push('D '+c.depth_cm);if(c.diameter_cm)p.push('Ø '+c.diameter_cm);if(c.size_cm)p.push(c.size_cm);return p.length?p.join(' × ')+' cm':''}
+function safeUrl(u){return /^https:\/\//.test(u||'')?u:null}
+function card(o){
+  const c=el('article','card');
+  c.append(el('h2',null,o.name));
+  const m=el('div','meta');
+  m.append(el('span','tag st '+o.status,nice(o.status)),el('span','tag',nice(o.category)));
+  if(o.subtype)m.append(el('span','tag',nice(o.subtype)));
+  (o.style_ref||[]).forEach(r=>m.append(el('span','tag',nice(r))));
+  c.append(m);
+  if(o.placement_hint)c.append(el('div','hint','Placement: '+o.placement_hint));
+  if(o.observed_in)c.append(el('div','hint','Seen in: '+o.observed_in));
+  const ul=el('ul','cands');
+  (o.candidates||[]).forEach(k=>{
+    const li=el('li');const u=safeUrl(k.url);
+    if(u){const a=el('a',null,k.label||u);a.href=u;a.target='_blank';a.rel='noopener';li.append(a)}else li.append(el('span',null,k.label||'Candidate'));
+    const pr=price(k);if(pr)li.append(el('span','px',pr));
+    [dims(k),k.socket?'Socket '+k.socket:'',k.dims_note,k.notes].filter(Boolean).forEach(t=>li.append(el('span','sub',t)));
+    ul.append(li)});
+  c.append(ul.children.length?ul:el('div','empty','No candidates yet.'));
+  return c;
+}
+function draw(){
+  const q=$('q').value.toLowerCase(),cat=$('cat').value,ref=$('ref').value;
+  const list=data.objects.filter(o=>{
+    if(o.status==='reference_only'?!showRef:!showCand)return false;
+    if(cat&&o.category!==cat)return false;
+    if(ref&&!(o.style_ref||[]).includes(ref))return false;
+    return !q||JSON.stringify(o).toLowerCase().includes(q)});
+  const g=$('grid');g.replaceChildren(...list.map(card));
+  if(!list.length)g.append(el('p','empty','Nothing matches those filters.'));
+  $('count').textContent=list.length+' of '+data.objects.length+' items';
+}
+function toggle(id,get,set){$(id).onclick=()=>{set(!get());$(id).classList.toggle('on',get());$(id).setAttribute('aria-pressed',get());draw()}}
+fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  data=d;
+  $('intro').textContent=(d.meta&&d.meta.updated?'Last update: '+d.meta.updated.split('.')[0]+'. ':'')+d.objects.length+' items from '+Object.keys(d.style_references).length+' style references.';
+  [...new Set(d.objects.map(o=>o.category))].sort().forEach(c=>{const o=el('option',null,nice(c));o.value=c;$('cat').append(o)});
+  Object.keys(d.style_references).forEach(k=>{const o=el('option',null,nice(k));o.value=k;$('ref').append(o)});
+  Object.entries(d.style_references).forEach(([k,r])=>{
+    const b=el('div','ref');b.append(el('h3',null,nice(k)));
+    b.append(el('p',null,r.source_account||''));
+    const sw=el('div','sw');(r.palette||[]).forEach(p=>sw.append(el('span',null,p)));b.append(sw);
+    if(r.lighting)b.append(el('p',null,'Lighting: '+r.lighting));
+    if(r.layout_notes)b.append(el('p',null,r.layout_notes));
+    $('refgrid').append(b)});
+  ['q','cat','ref'].forEach(i=>$(i).addEventListener('input',draw));
+  toggle('cand',()=>showCand,v=>showCand=v);toggle('only',()=>showRef,v=>showRef=v);
+  draw();
+}).catch(()=>{$('intro').textContent='Could not load catalog.json. Open this page from the site, not from a file.'});
+</script>
+</body>
+</html>
