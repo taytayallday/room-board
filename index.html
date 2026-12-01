@@ -44,6 +44,9 @@ ul.cands{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-direction:
 .px{font-weight:700;font-variant-numeric:tabular-nums;margin-left:.3rem}
 .sub{display:block;color:var(--mute);font-size:.76rem;overflow-wrap:anywhere}
 .empty{color:var(--mute);font-style:italic}
+.mph{font-family:var(--display);font-size:1.4rem;margin:1.2rem 0 .2rem}
+.new{background:var(--accent);border-color:var(--accent);color:var(--onaccent);font-weight:700}
+.thumb{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:var(--line)}
 </style>
 </head>
 <body>
@@ -53,6 +56,11 @@ ul.cands{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-direction:
 <p id="intro">Loading the catalog.</p>
 </header>
 <details class="refs" id="refs"><summary>Style references</summary><div class="refgrid" id="refgrid"></div></details>
+<section id="mp" aria-labelledby="mph">
+<h2 id="mph" class="mph">Marketplace matches</h2>
+<p class="hint" id="mpnote"></p>
+<div class="grid" id="mpgrid"></div>
+</section>
 <div class="bar">
 <input id="q" type="search" placeholder="Search items, shops, notes" aria-label="Search">
 <select id="cat" aria-label="Category"><option value="">All categories</option></select>
@@ -106,6 +114,29 @@ function draw(){
   $('count').textContent=list.length+' of '+data.objects.length+' items';
 }
 function toggle(id,get,set){$(id).onclick=()=>{set(!get());$(id).classList.toggle('on',get());$(id).setAttribute('aria-pressed',get());draw()}}
+function mcard(m){
+  const c=el('article','card');
+  const im=safeUrl(m.image_url);if(im){const i=document.createElement('img');i.className='thumb';i.src=im;i.alt=m.title||'';i.loading='lazy';i.referrerPolicy='no-referrer';c.append(i)}
+  c.append(el('h2',null,m.title||'Listing'));
+  const t=el('div','meta');
+  if(m.is_new)t.append(el('span','tag new','New'));
+  if(m.similarity)t.append(el('span','tag st',m.similarity));
+  if(m.first_seen)t.append(el('span','tag',m.first_seen));
+  c.append(t);
+  const pr=m.price!=null?Number(m.price).toLocaleString('sv-SE')+' '+(m.currency==='SEK'||!m.currency?'kr':m.currency):'';
+  c.append(el('div','px',[pr,m.location,m.distance].filter(Boolean).join(' · ')));
+  if(m.matched_object_name)c.append(el('div','hint','Matches: '+m.matched_object_name));
+  if(m.match_reason)c.append(el('div','hint',m.match_reason));
+  if(m.condition)c.append(el('div','hint','Condition: '+m.condition));
+  const u=safeUrl(m.product_url);if(u){const a=el('a',null,'Open on Marketplace');a.href=u;a.target='_blank';a.rel='noopener';c.append(a)}
+  return c;
+}
+fetch('marketplace_matches.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  const ms=(Array.isArray(d)?d:d.matches||[]).slice().sort((a,b)=>String(b.first_seen||'').localeCompare(String(a.first_seen||'')));
+  const mt=d.meta||{};
+  $('mpnote').textContent=(mt.checked_at?'Last checked '+mt.checked_at.replace('T',' ').slice(0,16)+'. ':'')+(mt.location||'');
+  $('mpgrid').replaceChildren(...(ms.length?ms.map(mcard):[el('p','empty','No Marketplace matches yet. Muse checks daily.')]));
+}).catch(()=>{$('mpgrid').replaceChildren(el('p','empty','Marketplace matches are not available yet.'))});
 fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   data=d;
   $('intro').textContent=(d.meta&&d.meta.updated?'Last update: '+d.meta.updated.split('.')[0]+'. ':'')+d.objects.length+' items from '+Object.keys(d.style_references).length+' style references.';

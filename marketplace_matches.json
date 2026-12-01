@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "purpose": "Daily Facebook Marketplace matches for Taylor's living room, Gothenburg within 10 km. New listings only, newest first. For the Claude room-board artifact: show each match with is_new=true as a 'New' badge, grouped by first_seen date.",
+    "created": "2026-12-02",
+    "updated": "2026-12-02",
+    "checked_at": "2026-12-02T00:07:00+01:00",
+    "location": "Gothenburg, Sweden, within 10 km (lat 57.69223, lon 11.97675)",
+    "source": "Facebook Marketplace, daily check",
+    "units": "SEK",
+    "counts": {
+      "total_matches": 0,
+      "new_count": 0
+    },
+    "note_for_artifact": "Each match is a new item found on Marketplace. Fields: is_new (true when first found), first_seen (date first found), similarity (exact / close / vibe), matched_object_id / matched_object_name (which dictionary item it matches), match_reason. Show new items first, with their Marketplace link, price, location, and match reason."
+  },
+  "matches": []
+}
