@@ -73,7 +73,8 @@ ul.cands{list-style:none;margin:.2rem 0 0;padding:0;display:flex;flex-direction:
 </div>
 <script>
 const $=id=>document.getElementById(id);
-const nice=s=>String(s||'').replace(/_/g,' ');
+const nice=s=>s==='lights'?'Lights and lamps':String(s||'').replace(/_/g,' ');
+const catOf=o=>(o.category==='lamp'||o.category==='lighting')?'lights':o.category;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 let data=null,showCand=true,showRef=false;
 function price(c){const p=[];if(c.price_sek!=null)p.push(Number(c.price_sek).toLocaleString('sv-SE')+' kr');if(c.price_usd!=null)p.push('$'+c.price_usd);return p.join(' · ')}
@@ -83,7 +84,7 @@ function card(o){
   const c=el('article','card');
   c.append(el('h2',null,o.name));
   const m=el('div','meta');
-  m.append(el('span','tag st '+o.status,nice(o.status)),el('span','tag',nice(o.category)));
+  m.append(el('span','tag st '+o.status,nice(o.status)),el('span','tag',nice(catOf(o))));
   if(o.subtype)m.append(el('span','tag',nice(o.subtype)));
   (o.style_ref||[]).forEach(r=>m.append(el('span','tag',nice(r))));
   c.append(m);
@@ -106,7 +107,7 @@ function draw(){
   const q=$('q').value.toLowerCase(),cat=$('cat').value,ref=$('ref').value;
   const list=data.objects.filter(o=>{
     if(o.status==='reference_only'?!showRef:!showCand)return false;
-    if(cat&&o.category!==cat)return false;
+    if(cat&&catOf(o)!==cat)return false;
     if(ref&&!(o.style_ref||[]).includes(ref))return false;
     return !q||JSON.stringify(o).toLowerCase().includes(q)});
   const g=$('grid');g.replaceChildren(...list.map(card));
@@ -140,7 +141,7 @@ fetch('marketplace_matches.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   data=d;
   $('intro').textContent=(d.meta&&d.meta.updated?'Last update: '+d.meta.updated.split('.')[0]+'. ':'')+d.objects.length+' items from '+Object.keys(d.style_references).length+' style references.';
-  [...new Set(d.objects.map(o=>o.category))].sort().forEach(c=>{const o=el('option',null,nice(c));o.value=c;$('cat').append(o)});
+  [...new Set(d.objects.map(catOf))].sort().forEach(c=>{const o=el('option',null,nice(c));o.value=c;$('cat').append(o)});
   Object.keys(d.style_references).forEach(k=>{const o=el('option',null,nice(k));o.value=k;$('ref').append(o)});
   Object.entries(d.style_references).forEach(([k,r])=>{
     const b=el('div','ref');b.append(el('h3',null,nice(k)));
